@@ -195,6 +195,16 @@ export const CATEGORIES: Category[] = [
     keywords: ["golf cart", "golf car", "lsv", "cart repair", "cart batteries"],
   },
   {
+    slug: "trailer-sales-service",
+    name: "Trailer sales & service",
+    heading: "Trailer Sales & Service",
+    singular: "trailer dealer or repair shop",
+    group: "golf-carts-auto",
+    schemaType: "AutomotiveBusiness",
+    blurb: "new and used trailers, trailer parts and repairs",
+    keywords: ["trailer dealer", "utility trailer", "cargo trailer", "equipment trailer", "dump trailer", "car hauler", "trailer repair", "trailer parts"],
+  },
+  {
     slug: "auto-repair",
     name: "Auto repair",
     heading: "Auto Repair Shops",
