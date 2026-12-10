@@ -59,6 +59,16 @@ export const CATEGORIES: Category[] = [
     keywords: ["pt", "rehab", "physiotherapy"],
   },
   {
+    slug: "massage-therapy",
+    name: "Massage therapy",
+    heading: "Massage Therapy",
+    singular: "massage therapy business",
+    group: "health-wellness",
+    schemaType: "HealthAndBeautyBusiness",
+    blurb: "full-body, deep tissue, couples and foot massage",
+    keywords: ["massage", "massage therapist", "deep tissue", "couples massage", "foot massage", "sports massage", "spa"],
+  },
+  {
     slug: "gyms-fitness",
     name: "Gyms & fitness studios",
     heading: "Gyms & Fitness Studios",
