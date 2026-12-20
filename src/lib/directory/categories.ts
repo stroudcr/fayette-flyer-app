@@ -27,6 +27,16 @@ export const CATEGORIES: Category[] = [
     blurb: "locally made crafts, handmade gifts, artisan goods and custom creations",
     keywords: ["crafts", "handmade", "artisan", "makers", "gifts", "custom gifts"],
   },
+  {
+    slug: "boutiques-gifts",
+    name: "Boutiques & Gifts",
+    heading: "Boutiques & Gift Shops",
+    singular: "boutique or gift shop",
+    group: "shopping-gifts",
+    schemaType: "Store",
+    blurb: "local boutiques for clothing, accessories, home decor and gifts",
+    keywords: ["boutique", "clothing", "fashion", "accessories", "jewelry", "home decor", "gift shop", "gifts", "lifestyle"],
+  },
   // Health & Wellness
   {
     slug: "chiropractors",
