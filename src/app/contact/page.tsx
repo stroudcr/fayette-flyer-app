@@ -56,10 +56,10 @@ export default function ContactPage() {
                   Have a story idea or news tip? We want to hear about it.
                 </p>
                 <a
-                  href="mailto:tips@fayetteflyer.com"
+                  href="mailto:info@fayetteflyer.com"
                   className="text-navy hover:underline"
                 >
-                  tips@fayetteflyer.com
+                  info@fayetteflyer.com
                 </a>
               </div>
 
@@ -69,10 +69,10 @@ export default function ContactPage() {
                   Interested in reaching Fayette County residents?
                 </p>
                 <a
-                  href="mailto:advertise@fayetteflyer.com"
+                  href="mailto:info@fayetteflyer.com"
                   className="text-navy hover:underline"
                 >
-                  advertise@fayetteflyer.com
+                  info@fayetteflyer.com
                 </a>
               </div>
             </div>
