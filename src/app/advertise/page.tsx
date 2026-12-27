@@ -6,7 +6,7 @@ import styles from "./advertise.module.css";
 import { PresentingPartnerExample } from "./PresentingPartnerExample";
 import { SectionPartnerExample } from "./SectionPartnerExample";
 
-const advertisingEmail = "advertise@fayetteflyer.com";
+const advertisingEmail = "info@fayetteflyer.com";
 
 export const metadata: Metadata = {
   title: "Advertise | Reach Fayette County Residents",
